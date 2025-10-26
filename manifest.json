@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Dictionary",
+  "version": "1.0",
+  "description": "Search word meanings instantly",
+  "action": {
+      "default_popup": "popup.html",
+      "default_icon": "logo.png"
+    },
+    "icons": {
+        "500": "logo.png"
+    },
+    "permissions": ["contextMenus", "scripting", "activeTab"]
+}
